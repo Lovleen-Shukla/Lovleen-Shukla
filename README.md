@@ -2,11 +2,11 @@
 
 <div align="center">
 
-<img src="assets/hero.svg" alt="Lovleen Shukla: Backend, Systems and AI/ML engineer" width="100%"/>
+<img src="assests/hero.svg" alt="Lovleen Shukla: Backend, Systems and AI/ML engineer" width="100%"/>
 
 <br/>
 
-<img src="assets/terminal.svg" alt="terminal introducing Lovleen" width="100%"/>
+<img src="assests/terminal.svg" alt="terminal introducing Lovleen" width="100%"/>
 
 <br/>
 
@@ -16,7 +16,7 @@
 
 <br/><br/>
 
-<img src="assets/marquee.svg" alt="skills marquee" width="100%"/>
+<img src="assests/marquee.svg" alt="skills marquee" width="100%"/>
 
 </div>
 
@@ -25,7 +25,7 @@
 ## 🧠 The one I'm proudest of: a RAG pipeline that checks its own homework
 
 <div align="center">
-<img src="assets/pipeline.svg" alt="Corrective RAG pipeline animation" width="100%"/>
+<img src="assests/pipeline.svg" alt="Corrective RAG pipeline animation" width="100%"/>
 </div>
 
 Most RAG demos retrieve once and hope. **[CRAG-hybrid-rag](https://github.com/Lovleen-Shukla/CRAG-hybrid-rag)** runs dense *and* sparse search in parallel, fuses them with Reciprocal Rank Fusion, and grades the result before it ever reaches the LLM. The outcome was **+18% precision** over a dense-only baseline, deployed on AWS with a full CI/CD pipeline.
